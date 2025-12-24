@@ -1,0 +1,6 @@
+@DigiExam_HostAddress = http://localhost:5239
+
+GET {{DigiExam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
